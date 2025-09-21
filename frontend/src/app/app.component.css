@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+.container {
+  border: 1px solid #ddd;
+  padding: 20px;
+  display: inline-block;
+  border-radius: 10px;
+  background: #f9f9f9;
+}
